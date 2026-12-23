@@ -1,0 +1,19 @@
+[2026-12-22T14:50:12.470Z] Local admin bot listening on http://127.0.0.1:9091
+[2026-12-22T14:50:18.992Z] Bot visiting http://127.0.0.1:8086/report/67318632-26d6-4533-b2f8-fb0b4965a93a
+[2026-12-22T14:50:19.017Z] [main] HTTP 200 GET http://127.0.0.1:8086/report/67318632-26d6-4533-b2f8-fb0b4965a93a
+[2026-12-22T14:50:19.104Z] Bot opened popup #1: http://127.0.0.1:8086/flag
+[2026-12-22T14:50:19.107Z] [popup1] console.error: Failed to load resource: the server responded with a status of 404 (Not Found)
+[2026-12-22T14:50:20.895Z] Saved popup screenshot: C:\hienlt\atanm-dmh\workspace\evidence\screenshots\csp-bot-popup-8086-stage2-1.png
+[2026-12-22T14:50:37.442Z] Bot visiting http://127.0.0.1:8087/report/510092ed-1d04-4a4b-a8a9-4d48bc873a15
+[2026-12-22T14:50:37.462Z] [main] HTTP 200 GET http://127.0.0.1:8087/report/510092ed-1d04-4a4b-a8a9-4d48bc873a15
+[2026-12-22T14:50:37.539Z] Bot opened popup #1: http://127.0.0.1:8087/flag
+[2026-12-22T14:50:39.402Z] Saved popup screenshot: C:\hienlt\atanm-dmh\workspace\evidence\screenshots\csp-bot-popup-8087-stage2-1.png
+[2026-12-22T14:51:36.919Z] Bot visiting http://127.0.0.1:8084/report/9d9b74cc-ebbe-4524-9cbe-76f0338c179a
+[2026-12-22T14:51:36.937Z] [main] HTTP 200 GET http://127.0.0.1:8084/report/9d9b74cc-ebbe-4524-9cbe-76f0338c179a
+[2026-12-22T14:51:46.675Z] Bot visiting http://127.0.0.1:8085/report/7a86dc2f-132f-4c75-8266-2406b45df914
+[2026-12-22T14:51:46.690Z] [main] HTTP 200 GET http://127.0.0.1:8085/report/7a86dc2f-132f-4c75-8266-2406b45df914
+[2026-12-22T14:52:59.038Z] Bot visiting http://127.0.0.1:8086/report/ba71dc7d-0db9-471e-992b-18cdc9533f40
+[2026-12-22T14:52:59.056Z] [main] HTTP 200 GET http://127.0.0.1:8086/report/ba71dc7d-0db9-471e-992b-18cdc9533f40
+[2026-12-22T14:52:59.071Z] [main] console.error: Connecting to 'http://127.0.0.1:8086/flag' violates the following Content Security Policy directive: "default-src 'none'". Note that 'connect-src' was not explicitly set, so 'default-src' is used as a fallback. The action has been blocked.
+[2026-12-22T14:52:59.074Z] [main] console.error: Fetch API cannot load http://127.0.0.1:8086/flag. Refused to connect because it violates the document's Content Security Policy.
+[2026-12-22T14:52:59.075Z] [main] pageerror: Failed to fetch

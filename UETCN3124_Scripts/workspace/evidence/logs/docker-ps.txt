@@ -1,0 +1,6 @@
+﻿lactf-csp-both | lactf-csp:local | 127.0.0.1:8085->8080/tcp | Up 4 minutes
+lactf-csp-escape | lactf-csp:local | 127.0.0.1:8084->8080/tcp | Up 4 minutes
+lactf-csp-csp | lactf-csp:local | 127.0.0.1:8083->8080/tcp | Up 4 minutes
+lactf-zero-trust-fixed | lactf-zero-trust:local | 127.0.0.1:8082->8080/tcp | Up 4 minutes
+lactf-csp | lactf-csp:local | 127.0.0.1:8081->8080/tcp | Up 6 minutes
+lactf-zero-trust | lactf-zero-trust:local | 127.0.0.1:8080->8080/tcp | Up 6 minutes

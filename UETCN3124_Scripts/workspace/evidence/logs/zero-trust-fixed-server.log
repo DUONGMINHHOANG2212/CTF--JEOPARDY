@@ -1,0 +1,3 @@
+Listening on port 8080 (HARDENED: cipher.final() enabled)
+[auth] rejected invalid cookie: Unsupported state or unable to authenticate data
+[auth] rejected invalid cookie: Unsupported state or unable to authenticate data
